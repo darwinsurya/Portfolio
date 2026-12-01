@@ -1,4 +1,4 @@
-﻿import { asset } from './asset';
+import { asset } from './asset';
 
 export interface ProjectItem {
   id: string;
@@ -28,7 +28,7 @@ export const PROFILE = {
   resume: asset('portfolio/darwin-k-resume.pdf'),
   availability: 'Open to work',
   intro:
-    'IÃ¢â‚¬â„¢m an IT student exploring how interfaces, systems, and small details come together. Based in Chennai and finishing a B.Tech in Information Technology.',
+    'I’m an IT student exploring how interfaces, systems, and small details come together. Based in Chennai and finishing a B.Tech in Information Technology.',
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -51,9 +51,9 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Darwin Resume Builder',
     category: 'Browser application',
     year: '2025',
-    summary: 'An offline-capable rÃƒÂ©sumÃƒÂ© editor with 18 A4 templates.',
+    summary: 'An offline-capable résumé editor with 18 A4 templates.',
     description:
-      'Switch between layouts while keeping your content, preview edits live, back up your data as JSON, and export a PDF from the browser. RÃƒÂ©sumÃƒÂ©s are saved locally, so the editor keeps working offline.',
+      'Switch between layouts while keeping your content, preview edits live, back up your data as JSON, and export a PDF from the browser. Résumés are saved locally, so the editor keeps working offline.',
     stack: ['React', 'TypeScript', 'Vite'],
     repoUrl: 'https://github.com/darwinsurya/resume-builder',
     image: asset('portfolio/work-resume.png'),
@@ -61,10 +61,10 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'alice',
     index: '03',
-    title: 'AliceÃ¢â‚¬â„¢s Storybook Archive',
+    title: 'Alice’s Storybook Archive',
     category: 'Interactive reading room',
     year: '2025',
-    summary: 'A Victorian reading room for Lewis CarrollÃ¢â‚¬â„¢s 1865 classic.',
+    summary: 'A Victorian reading room for Lewis Carroll’s 1865 classic.',
     description:
       'The archive pairs public-domain text and John Tenniel engravings with adjustable text size, reading bookmarks, character cards, and interactive riddles. Built as a single-page experience that stays readable on every screen.',
     stack: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
@@ -222,7 +222,7 @@ export const SKILLS = [
 export const PERSPECTIVE = {
   quote:
     'A good interface lets people finish what they came to do without ever asking them to notice the design.',
-  attribution: 'Darwin K Ã¢â‚¬â€ on interface work',
+  attribution: 'Darwin K — on interface work',
   notes: [
     'Clarity is a feature.',
     'Motion should explain, not perform.',
@@ -254,24 +254,24 @@ export const STRENGTHS = {
     {
       title: 'Problem Solving',
       label: 'IEEE Award Winner',
-      text: 'Ã¢â‚¬Å“Debugging is one of my favorite parts of coding. I won 2nd prize in the IEEE Error Detection contest by digging deep into broken logic.Ã¢â‚¬Â',
+      text: '“Debugging is one of my favorite parts of coding. I won 2nd prize in the IEEE Error Detection contest by digging deep into broken logic.”',
     },
     {
       title: 'Code Craftsmanship',
       label: 'Backend & Shells',
-      text: 'Ã¢â‚¬Å“I like writing code that is clean, readable, and easy to maintain. I work with JavaScript, Java, and Python, and spend a lot of time in Linux.Ã¢â‚¬Â',
+      text: '“I like writing code that is clean, readable, and easy to maintain. I work with JavaScript, Java, and Python, and spend a lot of time in Linux.”',
     },
     {
       title: 'Adaptability',
       label: 'Continuous Learning',
-      text: 'Ã¢â‚¬Å“I am always looking for new things to learn. Recently I\'ve been focused on cloud technologies, prompt structures, and large language models.Ã¢â‚¬Â',
+      text: '“I am always looking for new things to learn. Recently I\'ve been focused on cloud technologies, prompt structures, and large language models.”',
     },
   ],
 };
 
 export const BACKGROUND = [
   {
-    period: '2022 Ã¢â‚¬â€ 2026',
+    period: '2022 — 2026',
     title: 'B.Tech, Information Technology',
     place: 'Panimalar Engineering College',
     note: 'CGPA 8.0 / 10. Coursework across data structures, databases, networks, and software engineering.',
@@ -289,5 +289,4 @@ export const BACKGROUND = [
     note: 'Second place in IEEE Error Detection and a participant in the IEEE 24-hour coding contest.',
   },
 ];
-
 
