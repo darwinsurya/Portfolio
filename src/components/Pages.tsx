@@ -47,7 +47,7 @@ export function LabPage() {
       <div className="mono section-tag"><span id="lab-experiments-title">01 / Experiments</span><span>Interactive projects</span></div>
       <div className="lab-experiments">
         {labItems.map(({ project, title }) => <a className="lab-card lab-project" key={project.id} href={`#case/${project.id}`} id={`lab-${project.id}`} data-project-link>
-          <ProjectCover project={project} /><span>{project.year}</span><div className="lab-caption"><h2>{title}</h2><p>{project.summary}</p></div>
+          <ProjectCover project={project} /><div className="lab-caption"><h2>{title}</h2><p>{project.summary}</p></div>
         </a>)}
       </div>
     </section>

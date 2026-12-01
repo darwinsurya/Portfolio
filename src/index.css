@@ -613,9 +613,8 @@ a:is(:hover, :focus-visible) .project-arrow { translate: 3px -3px; }
 .lab-card > img, .lab-project .project-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 260ms var(--motion-out); }
 .lab-card:is(:hover, :focus-visible) > img, .lab-card:is(:hover, :focus-visible) .project-cover { transform: scale(1.04); }
 .lab-card::after { position: absolute; z-index: -1; inset: 0; content: ''; background: linear-gradient(0deg, rgb(0 0 0 / 91%), rgb(0 0 0 / 24%) 45%, transparent 68%), linear-gradient(180deg, rgb(0 0 0 / 54%), transparent 30%); }
-.lab-card > span { position: absolute; top: clamp(16px,1.45vw,24px); right: clamp(16px,1.45vw,24px); }
 .lab-card h2 { font-size: clamp(1.2rem, 1.8vw, 2rem); max-width: 18ch; line-height: 1.08; margin-bottom: 10px; }
-.lab-card p, .lab-card > span { font-size: .88rem; line-height: 1.4; }
+.lab-card p { font-size: .88rem; line-height: 1.4; }
 
 .cert-stack-layout { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(28px, 5vw, 72px); }
 .cert-meta { display: grid; gap: 18px; align-content: center; }
