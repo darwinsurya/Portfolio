@@ -1,20 +1,41 @@
+<div align="center">
+
 # Darwin K — Portfolio
 
-A light, editorial-style personal portfolio for **Darwin K**, a full-stack developer based in Chennai, India. It presents selected projects, interactive lab experiments, certifications, and contact details in a single fast React application.
+**Full-stack developer** · Chennai, India
 
-**Live site:** https://darwinsurya.github.io/Portfolio/
+[![Live site](https://img.shields.io/badge/Live_site-darwinsurya.github.io-2f6f4e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://darwinsurya.github.io/Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-darwinsurya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/darwinsurya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-darwin--surya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darwin-surya/)
+
+![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/Deployed_on-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+
+</div>
+
+<p align="center">
+  <img src="docs/preview-desktop.jpg" alt="Portfolio home page on desktop" width="640">
+  &nbsp;&nbsp;
+  <img src="docs/preview-mobile.jpg" alt="Portfolio home page on mobile" width="150">
+  <br>
+  <sub>Desktop and mobile home page</sub>
+</p>
 
 ---
 
 ## Overview
 
-The site is a client-side single-page application with hash-based routing, so every section and case study is directly linkable and works on static hosting without server rewrites.
+A light, editorial-style portfolio built as a fast client-side single-page application. Hash-based routing makes every section and case study directly linkable on static hosting — no server rewrites required.
 
-- **Pages:** Home, Code, Lab, Work archive, Contact
-- **Case studies:** one per project at `#case/<project-id>`
-- **Certificate deck:** browse all 13 certifications with links to each credential
-- **Motion:** scroll reveals, a technologies canvas, gallery transitions, and view transitions where supported
-- **Accessibility:** skip link, focus management on route changes, keyboard-operable certificate deck, reduced-motion support
+| | |
+| --- | --- |
+| **Pages** | Home, Code, Lab, Work archive, Contact |
+| **Case studies** | One per project at `#case/<project-id>` |
+| **Certificate deck** | Browse all 13 certifications, each linked to its credential |
+| **Motion** | Scroll reveals, technologies canvas, gallery transitions, view transitions |
+| **Accessibility** | Skip link, focus management on route change, keyboard-operable deck, reduced-motion support |
 
 ## Tech stack
 
@@ -24,15 +45,26 @@ The site is a client-side single-page application with hash-based routing, so ev
 | Language | TypeScript |
 | Build tool | Vite 8 |
 | Styling | Hand-written CSS with custom properties |
-| Fonts | Bricolage Grotesque, Epilogue, IBM Plex Mono (self-hosted via Fontsource) |
-| Routing | Hash router implemented in `src/App.tsx` |
+| Fonts | Bricolage Grotesque, Epilogue, IBM Plex Mono — self-hosted via Fontsource |
+| Routing | Hash router in `src/App.tsx` |
 | Hosting | GitHub Pages |
 
 No runtime dependencies beyond React and self-hosted fonts.
 
+## Routes
+
+| Route | Page |
+| --- | --- |
+| `#top` | Home — hero, technologies, selected work, archive, contact |
+| `#code` | Code — engineering focus and experience |
+| `#lab` | Lab — experiments and certifications |
+| `#work/all` | Work — full project archive |
+| `#contact` | Contact |
+| `#case/<id>` | Project case study |
+
 ## Project structure
 
-```
+```text
 portfolio/
 ├─ public/
 │  ├─ favicon.svg
@@ -59,6 +91,8 @@ portfolio/
 **Requirements:** Node.js 20.19+ or 22.12+ and npm.
 
 ```bash
+git clone https://github.com/darwinsurya/Portfolio.git
+cd Portfolio
 npm install
 npm run dev
 ```
@@ -76,14 +110,16 @@ Vite prints the local URL (typically `http://localhost:5173/`).
 
 ## Deployment
 
-The site is published from the **`gh-pages`** branch, which serves the contents of `dist/` at https://darwinsurya.github.io/Portfolio/.
+The site is published from the **`gh-pages`** branch, which serves the contents of `dist/` at <https://darwinsurya.github.io/Portfolio/>.
 
 Build with the repository sub-path, then publish the output:
 
-```bash
+```powershell
 # Windows PowerShell
 $env:BASE_PATH="/Portfolio/"; npm run build
+```
 
+```bash
 # macOS / Linux
 BASE_PATH=/Portfolio/ npm run build
 ```
@@ -92,7 +128,7 @@ BASE_PATH=/Portfolio/ npm run build
 
 To publish, commit the contents of `dist/` (including an empty `.nojekyll` file) to the `gh-pages` branch.
 
-Alternatively, add a GitHub Pages workflow (for example with `actions/upload-pages-artifact` and `actions/deploy-pages`) to build and deploy on every push to `main`, then set **Settings → Pages → Source** to **GitHub Actions**.
+> **Tip:** To automate this, add a GitHub Pages workflow using `actions/upload-pages-artifact` and `actions/deploy-pages`, then set **Settings → Pages → Source** to **GitHub Actions**.
 
 ## Editing content
 
@@ -104,8 +140,10 @@ Most content lives in `src/data/portfolioData.ts`:
 
 Drop new images into `public/portfolio/` and reference them with `asset('portfolio/<file>')`.
 
-## Links
+---
 
-- GitHub: https://github.com/darwinsurya
-- LinkedIn: https://www.linkedin.com/in/darwin-surya/
-- Resume: https://darwinsurya.github.io/Portfolio/portfolio/darwin-k-resume.pdf
+<div align="center">
+
+**Darwin K** · [GitHub](https://github.com/darwinsurya) · [LinkedIn](https://www.linkedin.com/in/darwin-surya/) · [Resume](https://darwinsurya.github.io/Portfolio/portfolio/darwin-k-resume.pdf)
+
+</div>
