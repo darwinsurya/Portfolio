@@ -12,6 +12,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/Deployed_on-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+![License](https://img.shields.io/badge/License-Proprietary_·_All_Rights_Reserved-b3261e?style=flat-square&logo=creativecommons&logoColor=white)
+
 
 </div>
 
@@ -139,6 +141,14 @@ Most content lives in `src/data/portfolioData.ts`:
 - Certifications and strengths — rendered by `Pages.tsx`
 
 Drop new images into `public/portfolio/` and reference them with `asset('portfolio/<file>')`.
+
+## License
+
+**© 2026 Darwin K. All rights reserved.**
+
+This repository is publicly visible for review only. It is **not** open source. No permission is granted to copy, fork, clone, redistribute, modify, or reuse the code, design, layout, written content, images, or videos — in whole or in part — for any other project or portfolio.
+
+Viewing the live site is permitted; copying it is not. See [LICENSE](LICENSE) for the full terms. For permission requests, contact <ds6panimalar@gmail.com>.
 
 ---
 

@@ -140,7 +140,7 @@ function Footer() {
       <Wordmark reactive />
       <span className="footer-mark-line" aria-hidden="true"><Underline /></span>
     </a>
-    <div className="footer-end"><a href="#top">Back to top ↑</a><p>{PROFILE.name}. {PROFILE.role}.</p></div>
+    <div className="footer-end"><a href="#top">Back to top ↑</a><p>© {new Date().getFullYear()} {PROFILE.name}. All rights reserved.</p></div>
   </footer>;
 }
 
