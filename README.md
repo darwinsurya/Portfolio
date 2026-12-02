@@ -90,7 +90,9 @@ BASE_PATH=/Portfolio/ npm run build
 
 `vite.config.ts` reads `BASE_PATH` into `base`, and `src/data/asset.ts` prefixes every image, video, resume, and certificate URL with `import.meta.env.BASE_URL`, so assets resolve correctly under `/Portfolio/`.
 
-To publish, commit the contents of `dist/` (including an empty `.nojekyll` file) to the `gh-pages` branch. A GitHub Actions workflow for automatic deployment is included in the working tree at `.github/workflows/deploy.yml`; it requires a token with the `workflow` scope to be added to the repository.
+To publish, commit the contents of `dist/` (including an empty `.nojekyll` file) to the `gh-pages` branch.
+
+Alternatively, add a GitHub Pages workflow (for example with `actions/upload-pages-artifact` and `actions/deploy-pages`) to build and deploy on every push to `main`, then set **Settings → Pages → Source** to **GitHub Actions**.
 
 ## Editing content
 
