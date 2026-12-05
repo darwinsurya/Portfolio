@@ -774,7 +774,11 @@ a:is(:hover, :focus-visible) .project-arrow { translate: 3px -3px; }
   .site-header .nav-contact { margin-left: 2px; padding: 0 10px; font-size: 10.5px; }
   .home-hero { min-height: 645px; }
   .hero-orbit { --orbit-rx: 38cqw; --orbit-ry: 30cqh; }
-  .orbit-tile { width: calc(var(--mw) * 0.7); }
+  .orbit-tile { width: calc(var(--mw) * 0.7); aspect-ratio: 1; border-radius: 50%; }
+  .orbit-tile::after { border-radius: 50%; }
+  .orbit-caption { opacity: 1; }
+  .orbit-tile:active { z-index: 40; box-shadow: 0 20px 28px -11px rgb(12 12 12 / 45%); }
+  .orbit-tile:active .project-cover { transform: scale(1.07); }
   .home-hero[data-project-highlight="true"] .hero-orbit { --spiral-turn: 10deg; --spiral-radius: .96; }
   .hero-identity { top: 47%; width: 102%; aspect-ratio: 2.9; }
   .hero-identity .wordmark { font-size: clamp(2.65rem, 18vw, 7.3rem); transform: scaleX(1.38); }
@@ -838,6 +842,15 @@ a:is(:hover, :focus-visible) .project-arrow { translate: 3px -3px; }
   .case-meta { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .case-body { grid-template-columns: 1fr; }
   .case-study-page article > .project-cover { aspect-ratio: 16/10; }
+  /* Touch-friendly feedback (hover doesn't fire on touch) */
+  a:active .project-arrow { translate: 3px -3px; }
+  .under-link:active, .dark-link:active, .callout-email:active { color: var(--blue); }
+  .site-header nav a:not(.nav-contact):active { background: rgb(0 0 0 / 8%); }
+  .pill:active { background: var(--ink); color: var(--paper); }
+  .copy-email:active, .cert-arrows button:active { border-color: var(--blue); color: var(--blue); background: #fff; }
+  .contact-topic:active, .footer-socials a:active { background: #fff; }
+  .lab-card:active > img, .lab-card:active .project-cover { transform: scale(1.04); }
+  .cert-deck-card[data-depth="0"]:active { transform: translate3d(0, -6px, 0) scale(1.015); }
 }
 
 @media (max-width: 370px) {
