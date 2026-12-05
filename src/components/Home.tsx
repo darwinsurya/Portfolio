@@ -486,7 +486,7 @@ function WorkGallery() {
             <ProjectCover project={project} />
             <div className="gallery-caption">
               <h3>{project.title}</h3><span className="project-arrow" aria-hidden="true">↗</span>
-              <p className="mono">{project.category}<i />{project.year}</p>
+              <p className="mono">{project.category}</p>
             </div>
           </a>)}
         </div>
