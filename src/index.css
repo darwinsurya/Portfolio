@@ -774,8 +774,8 @@ a:is(:hover, :focus-visible) .project-arrow { translate: 3px -3px; }
   .site-header .nav-contact { margin-left: 2px; padding: 0 10px; font-size: 10.5px; }
   .home-hero { min-height: 645px; }
   .hero-orbit { --orbit-rx: 38cqw; --orbit-ry: 30cqh; }
-  .orbit-tile { width: calc(var(--mw) * 0.7); aspect-ratio: 1; border-radius: 50%; }
-  .orbit-tile::after { border-radius: 50%; }
+  .orbit-tile { width: calc(var(--mw) * 0.7); }
+  .orbit-tile::after { border-radius: 0; }
   .orbit-caption { opacity: 1; }
   .orbit-tile:active { z-index: 40; box-shadow: 0 20px 28px -11px rgb(12 12 12 / 45%); }
   .orbit-tile:active .project-cover { transform: scale(1.07); }
