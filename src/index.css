@@ -773,8 +773,8 @@ a:is(:hover, :focus-visible) .project-arrow { translate: 3px -3px; }
   .site-header nav a { min-height: 34px; padding: 0 8px; font-size: clamp(.72rem, 3.3vw, .84rem); }
   .site-header .nav-contact { margin-left: 2px; padding: 0 10px; font-size: 10.5px; }
   .home-hero { min-height: 645px; }
-  .hero-orbit { --orbit-rx: 35cqw; --orbit-ry: 28cqh; }
-  .orbit-tile { width: var(--mw); }
+  .hero-orbit { --orbit-rx: 38cqw; --orbit-ry: 30cqh; }
+  .orbit-tile { width: calc(var(--mw) * 0.7); }
   .home-hero[data-project-highlight="true"] .hero-orbit { --spiral-turn: 10deg; --spiral-radius: .96; }
   .hero-identity { top: 47%; width: 102%; aspect-ratio: 2.9; }
   .hero-identity .wordmark { font-size: clamp(2.65rem, 18vw, 7.3rem); transform: scaleX(1.38); }
